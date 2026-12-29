@@ -16,14 +16,14 @@ Both skills stay thin by design: they fetch the canonical instructions live from
 ### Claude Code
 
 ```bash
-claude plugin marketplace add myeongjoon8848/adm-hub-plugin
+claude plugin marketplace add agentdomainmodel-hub/plugin
 claude plugin install adm-hub@adm-hub
 ```
 
 ### Antigravity
 
 ```bash
-agy plugin install https://github.com/myeongjoon8848/adm-hub-plugin
+agy plugin install https://github.com/agentdomainmodel-hub/plugin
 ```
 
 ### Other MCP clients
