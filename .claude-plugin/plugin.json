@@ -1,0 +1,18 @@
+{
+  "name": "adm-hub",
+  "version": "0.1.0",
+  "description": "Search, inspect, adopt, and author adm Model Bundles via adm hub.",
+  "author": {
+    "name": "adm hub",
+    "url": "https://agentdomainmodel.com"
+  },
+  "homepage": "https://agentdomainmodel.com",
+  "repository": "https://github.com/myeongjoon8848/adm-hub-plugin",
+  "license": "MIT",
+  "mcpServers": {
+    "adm-hub": {
+      "type": "http",
+      "url": "https://agentdomainmodel.com/mcp"
+    }
+  }
+}

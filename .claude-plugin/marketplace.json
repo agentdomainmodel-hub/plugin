@@ -1,0 +1,17 @@
+{
+  "name": "adm-hub",
+  "owner": {
+    "name": "adm hub"
+  },
+  "metadata": {
+    "description": "Official adm hub plugin for browsing, adopting, and authoring adm Model Bundles."
+  },
+  "plugins": [
+    {
+      "name": "adm-hub",
+      "source": "./",
+      "description": "Search, inspect, adopt, and author adm Model Bundles via adm hub.",
+      "version": "0.1.0"
+    }
+  ]
+}
